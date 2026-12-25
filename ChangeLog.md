@@ -1,5 +1,7 @@
 # ResBio-Evil-Workshop ChangeLog
 
+- Dec 25 2026 - Shared files matched to IMG Factory 1.6: 10 updated, 1 added.
+
 ## December 14, 2025
 
 ### Research Phase 1: File Format Documentation
